@@ -30,7 +30,7 @@ export const metadata = {
   description: `Katalog karakter ${situs.namaGame}: gambar, faksi, dan keterangan lengkap tiap karakter. Dibuat dengan Next.js 16 dan App Router.`,
 };
 
-// Viewport: lebar mengikuti perangkat, warna bilah browser HP, dan area aman (notch)
+// Viewport: lebar mengikuti perangkat
 export const viewport = {
   width: "device-width",
   initialScale: 1,
@@ -47,12 +47,12 @@ export default function RootLayout({ children }) {
       <body className="flex min-h-full flex-col font-sans">
         <Navbar />
 
-        <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:px-6 sm:py-10 2xl:max-w-[88rem]">
+        <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:px-6 sm:py-10 2xl:max-w-352">
           {children}
         </main>
 
         <footer className="border-t border-line bg-void/90">
-          <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 pt-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] sm:flex-row sm:items-center sm:justify-between sm:px-6 2xl:max-w-[88rem]">
+          <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 pt-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] sm:flex-row sm:items-center sm:justify-between sm:px-6 2xl:max-w-352">
             <p className="kode">
               {situs.nama} &copy; {situs.tahun}
             </p>

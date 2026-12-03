@@ -1,17 +1,17 @@
 // components/JamTerminal.jsx
 // Client Component: jam digital di navbar (butuh useState + useEffect).
-'use client';
+"use client";
 
-import { useEffect, useState } from 'react';
+import { useEffect, useState } from "react";
 
 function formatWaktu() {
   return new Date()
-    .toLocaleTimeString('id-ID', { hour12: false, timeZone: 'Asia/Jakarta' })
-    .replaceAll('.', ':');
+    .toLocaleTimeString("id-ID", { hour12: false, timeZone: "Asia/Jakarta" })
+    .replaceAll(".", ":");
 }
 
-export default function JamTerminal({ className = '' }) {
-  // null dulu agar HTML dari server dan browser sama (menghindari hydration mismatch)
+export default function JamTerminal({ className = "" }) {
+  // null dulu agar HTML dari server dan browser sama
   const [waktu, setWaktu] = useState(null);
 
   useEffect(() => {
@@ -31,8 +31,10 @@ export default function JamTerminal({ className = '' }) {
         <span className="kode text-signal-hi">Online</span>
       </span>
       <span className="font-mono text-sm tabular-nums text-frost">
-        {waktu ?? '--:--:--'}
-        <span className="ml-1.5 text-[10px] tracking-widest text-mute">WIB</span>
+        {waktu ?? "--:--:--"}
+        <span className="ml-1.5 text-[10px] tracking-widest text-mute">
+          WIB
+        </span>
       </span>
     </div>
   );

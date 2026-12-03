@@ -1,19 +1,17 @@
 // components/KartuKarakter.jsx
-// Kartu karakter yang bisa diklik menuju /karakter/[id].
-// Tidak memakai hook sehingga bisa dipakai di Server maupun Client Component.
-import Link from 'next/link';
-import GambarKarakter from '@/components/GambarKarakter';
-import PipTingkat from '@/components/PipTingkat';
-import { formatNomor } from '@/lib/format';
+import Link from "next/link";
+import GambarKarakter from "@/components/GambarKarakter";
+import PipTingkat from "@/components/PipTingkat";
+import { formatNomor } from "@/lib/format";
 
 export default function KartuKarakter({ karakter, nomor, indeks = 0 }) {
   return (
     <Link
       href={`/karakter/${karakter.id}`}
-      style={{ '--i': indeks }}
+      style={{ "--i": indeks }}
       className="masuk cut group block border border-line bg-deck transition-colors hover:border-signal focus-visible:border-signal"
     >
-      <div className="pindai relative aspect-[3/4] overflow-hidden border-b border-line bg-void">
+      <div className="pindai relative aspect-3/4 overflow-hidden border-b border-line bg-void">
         <GambarKarakter
           src={karakter.gambar}
           alt={`Potret ${karakter.nama}`}

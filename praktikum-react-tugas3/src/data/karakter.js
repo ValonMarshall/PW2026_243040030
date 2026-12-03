@@ -26,7 +26,7 @@
 export const daftarKarakter = [
   {
     id: "sr-01",
-    nama: "Lappland Saluzzo",
+    nama: "Lappland",
     namaKode: "Lappland",
     faksi: "Rhodes Island",
     peran: "Guard",
@@ -40,6 +40,7 @@ export const daftarKarakter = [
     Lappland telah ditetapkan untuk menjalani pengawasan medis ketat akibat gejala Oripathy yang parah.
     Menurut laporan yang belum terkonfirmasi, Lappland mungkin berasal dari sebuah keluarga di Siracusa yang dikenal bergaul dalam lingkaran berbahaya tertentu, namun setelah menelusuri semua daftar aktif dan tidak aktif yang berkaitan dengan Siracusa, tidak ditemukan hubungan antara Lappland dengan keluarga mana pun. Karena risiko ekstrem yang terlibat dalam menyelidiki keluarga-keluarga di Siracusa, penyelidikan tersebut telah dihentikan.`,
     profil: {
+      Nama: "Lappland Saluzzo",
       Gender: "Perempuan",
       Pengalaman: "5 tahun",
       Asal: "Siracusa",
@@ -50,7 +51,7 @@ export const daftarKarakter = [
   },
   {
     id: "pl-02",
-    nama: "Cellinia Texas",
+    nama: "Texas The Omertosa",
     namaKode: "Texas",
     faksi: "Penguin Logistics",
     peran: "Vanguard",
@@ -66,6 +67,7 @@ Meskipun Texas mungkin pendiam, gaya bertarungnya justru sebaliknya. Gaya bertar
 Di Rhodes Island, Operator tanpa pelatihan formal sebenarnya merupakan mayoritas, tetapi dalam hal penggunaan senjata, kebanyakan dari mereka akan mengikuti protokol yang telah ditetapkan. Namun, Texas tidak demikian.
 Meskipun kini dia sedikit lebih pendiam, masih terlihat sisa-sisa pemikiran yang mungkin tidak disadarinya sendiri—keyakinannya bahwa tujuan tunggal dari semua senjata adalah untuk membunuh.`,
     profil: {
+      Nama: "Cellinia Texas",
       Gender: "Perempuan",
       Pengalaman: "3 tahun",
       Asal: "Columbia",
@@ -76,8 +78,8 @@ Meskipun kini dia sedikit lebih pendiam, masih terlihat sisa-sisa pemikiran yang
   },
   {
     id: "rb-04",
-    nama: "Ayers",
-    namaKode: "Ayerscarpe",
+    nama: "Ayerscarpe",
+    namaKode: "Ayers",
     faksi: "Rim Billiton Inc",
     peran: "Guard",
     tingkat: 5,
@@ -89,6 +91,7 @@ Meskipun kini dia sedikit lebih pendiam, masih terlihat sisa-sisa pemikiran yang
 Ada banyak cara bagi seorang pengawal untuk melindungi targetnya. Beberapa orang lebih suka menggunakan langkah-langkah defensif untuk meminimalkan kerusakan, sementara yang lain mahir dalam memasang jebakan untuk menggagalkan serangan musuh. Namun, metode pertahanan yang disukai Ayerscarpe adalah memusnahkan musuh-musuhnya. Meskipun ia adalah orang yang pendiam, serangan-serangannya yang ganas memang menegaskan statusnya sebagai seorang operator yang percaya bahwa pertahanan terbaik adalah serangan yang baik
 `,
     profil: {
+      nama: "Ayers",
       Gender: "Laki Laki",
       Pengalaman: "1 tahun",
       Asal: "RIM Billiton",
@@ -99,8 +102,8 @@ Ada banyak cara bagi seorang pengawal untuk melindungi targetnya. Beberapa orang
   },
   {
     id: "rl-08",
-    nama: "Elena Urbica",
-    namaKode: "Astgenne",
+    nama: "Astgenne",
+    namaKode: "Elena Urbica",
     faksi: "Rhine Lab",
     peran: "Caster",
     tingkat: 5,
@@ -113,6 +116,7 @@ Ini bukanlah kali pertama Astgenne berada di Rhodes Island. Ia terjangkit Oripat
 
 `,
     profil: {
+      Nama: "Elena Urbica",
       Gender: "Perempuan",
       Pengalaman: "Tidak ada",
       Asal: "Columbia",
@@ -139,6 +143,7 @@ Gaya bertarung Glaucus sangat tidak biasa. Hal ini mungkin disebabkan oleh senja
 — Operator Anonim`,
 
     profil: {
+      nama: "Glaucus",
       Gender: "Perempuan",
       Pengalaman: "4 tahun",
       Asal: "Aegir",
@@ -166,6 +171,7 @@ Panah kecil yang ia gunakan telah terbukti sebagai senjata jarak jauh yang ampuh
 
 `,
     profil: {
+      Nama: "Blue Poison",
       Gender: "Perempuan",
       Pengalaman: "1 tahun",
       Asal: "Tidak diketahui",
@@ -176,8 +182,8 @@ Panah kecil yang ia gunakan telah terbukti sebagai senjata jarak jauh yang ampuh
   },
   {
     id: "jc-06",
-    nama: "Ensia Silverash",
-    namaKode: "Cliffheart",
+    nama: "Cliffheart",
+    namaKode: "Ensia Silverash",
     faksi: "Karlan Trade",
     peran: "Specialist",
     tingkat: 5,
@@ -189,6 +195,7 @@ Panah kecil yang ia gunakan telah terbukti sebagai senjata jarak jauh yang ampuh
 Cliffheart adalah seorang penjelajah dan pendaki ulung. Refleks dan daya tahannya jauh melampaui apa yang dianggap mungkin oleh orang biasa. Bahkan dengan benda yang paling sederhana sekalipun, Cliffheart mampu melewati rintangan yang akan menghentikan langkah kebanyakan orang. Cliffheart lebih nyaman menggunakan peralatan panjatnya daripada senjata jarak dekat konvensional. Bahkan di medan perang, ia menggunakan peralatan tersebut sebagai senjata. Jangan meragukan kekuatan sekop salju atau pemecah es miliknya——di tangan orang yang tepat, bahkan alat-alat seperti ini pun bisa menjadi mematikan.
 `,
     profil: {
+      Nama: "Ensia Silverash",
       Gender: "Perempuan",
       Pengalaman: "6 bulan",
       Asal: "Kjerag",
@@ -224,6 +231,7 @@ Oh, iya, satu hal lagi. Saat Dusk dan Nian saling bertengkar, itu benar-benar lu
 — Operator Medis Hibiscus`,
 
     profil: {
+      Nama: "Dusk",
       Gender: "Perempuan",
       Pengalaman: "[CONFIDENTIAL]",
       Asal: "Yan",
@@ -234,8 +242,8 @@ Oh, iya, satu hal lagi. Saat Dusk dan Nian saling bertengkar, itu benar-benar lu
   },
   {
     id: "pl-03",
-    nama: "Lemuel",
-    namaKode: "Exusiai",
+    nama: "Exusiai",
+    namaKode: "Lemuel",
     faksi: "Penguin Logistics",
     peran: "Marksman",
     tingkat: 6,
@@ -285,6 +293,7 @@ Untungnya, Nian tidak memiliki kebiasaan mengganggu pekerjaan orang lain dan seb
 
 `,
     profil: {
+      Nama: "Nian",
       Gender: "Perempuan",
       Pengalaman: "Tidak ada",
       Asal: "Yan",
@@ -295,8 +304,8 @@ Untungnya, Nian tidak memiliki kebiasaan mengganggu pekerjaan orang lain dan seb
   },
   {
     id: "vc-17",
-    nama: "Feist",
-    namaKode: "Stainless",
+    nama: "Stainless",
+    namaKode: "Feist",
     faksi: "Rhodes Island",
     peran: "Specialist",
     tingkat: 6,
@@ -315,6 +324,7 @@ Meskipun ceria dan bersemangat, Stainless tidak sembarangan mengabaikan perasaan
 - Kepala Insinyur Closure
 `,
     profil: {
+      Nama: "Feist",
       Gender: "Laki Laki",
       Pengalaman: "1 tahun",
       Asal: "Victoria",
@@ -325,8 +335,8 @@ Meskipun ceria dan bersemangat, Stainless tidak sembarangan mengabaikan perasaan
   },
   {
     id: "rl-10",
-    nama: "Olivia Silence",
-    namaKode: "Silence The Pragmatic",
+    nama: "Silence The Pragmatic",
+    namaKode: "Olivia Silence",
     faksi: "Rhine Lab",
     peran: "Supporter",
     tingkat: 6,
@@ -346,6 +356,7 @@ Tidak diragukan lagi bahwa ini merupakan niat baiknya terhadap Rhodes Island, da
 
 `,
     profil: {
+      Nama: "Olivia Silence",
       Gender: "Perempuan",
       Pengalaman: "Tidak ada",
       Asal: "Columbia",

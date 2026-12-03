@@ -1,11 +1,11 @@
-// app/karakter/[id]/page.js — Detail Karakter (Dynamic Route)
-import Link from 'next/link';
-import { notFound } from 'next/navigation';
-import GambarKarakter from '@/components/GambarKarakter';
-import PipTingkat from '@/components/PipTingkat';
-import TombolPantau from '@/components/TombolPantau';
-import { semuaKarakter, ambilKarakter, ambilTetangga } from '@/lib/karakter';
-import { formatNomor } from '@/lib/format';
+//  Detail Karakter (Dynamic Route)
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import GambarKarakter from "@/components/GambarKarakter";
+import PipTingkat from "@/components/PipTingkat";
+import TombolPantau from "@/components/TombolPantau";
+import { semuaKarakter, ambilKarakter, ambilTetangga } from "@/lib/karakter";
+import { formatNomor } from "@/lib/format";
 
 // Menyiapkan halaman statis untuk setiap id yang ada di data/karakter.js
 export function generateStaticParams() {
@@ -15,7 +15,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { id } = await params;
   const karakter = ambilKarakter(id);
-  return { title: karakter ? karakter.nama : 'Rekaman Tidak Ditemukan' };
+  return { title: karakter ? karakter.nama : "Rekaman Tidak Ditemukan" };
 }
 
 export default async function DetailKarakterPage({ params }) {
@@ -46,7 +46,7 @@ export default async function DetailKarakterPage({ params }) {
       <article className="grid gap-8 lg:grid-cols-12 lg:gap-12">
         {/* Potret */}
         <figure className="lg:col-span-5">
-          <div className="brk relative mx-auto aspect-[3/4] max-w-sm overflow-hidden border border-line-hi bg-deck lg:max-w-none">
+          <div className="brk relative mx-auto aspect-3/4 max-w-sm overflow-hidden border border-line-hi bg-deck lg:max-w-none">
             <GambarKarakter
               src={karakter.gambar}
               alt={`Potret ${karakter.nama}`}
@@ -58,20 +58,23 @@ export default async function DetailKarakterPage({ params }) {
             <span>Potret // Arsip</span>
             <span className="text-signal-hi">REC-{formatNomor(nomor)}</span>
           </figcaption>
-          <div className="penggaris mx-auto mt-2 max-w-sm lg:max-w-none" aria-hidden="true" />
+          <div
+            className="penggaris mx-auto mt-2 max-w-sm lg:max-w-none"
+            aria-hidden="true"
+          />
         </figure>
 
         {/* Berkas */}
         <div className="space-y-8 lg:col-span-7">
           <header className="space-y-4">
             <p className="kode">
-              Rekaman{' '}
-              <span className="text-signal-hi">{formatNomor(nomor)}</span> /{' '}
+              Rekaman{" "}
+              <span className="text-signal-hi">{formatNomor(nomor)}</span> /{" "}
               {formatNomor(total)}
               {karakter.namaKode && <> &nbsp;·&nbsp; {karakter.namaKode}</>}
             </p>
 
-            <h1 className="break-words font-display text-4xl font-bold uppercase leading-none tracking-tight sm:text-6xl">
+            <h1 className="wrap-break-word font-display text-4xl font-bold uppercase leading-none tracking-tight sm:text-6xl">
               {karakter.nama}
             </h1>
 
@@ -90,7 +93,7 @@ export default async function DetailKarakterPage({ params }) {
           {profil.length > 0 && (
             <section aria-labelledby="judul-profil">
               <h2 id="judul-profil" className="kode mb-2 text-signal-hi">
-                // Data profil
+                Data profil
               </h2>
               <dl className="divide-y divide-line border-y border-line">
                 {profil.map(([kunci, nilai]) => (
@@ -100,7 +103,9 @@ export default async function DetailKarakterPage({ params }) {
                       className="-translate-y-0.5 flex-1 border-b border-dotted border-dim"
                       aria-hidden="true"
                     />
-                    <dd className="text-right font-medium text-frost">{nilai}</dd>
+                    <dd className="text-right font-medium text-frost">
+                      {nilai}
+                    </dd>
                   </div>
                 ))}
               </dl>
@@ -109,7 +114,7 @@ export default async function DetailKarakterPage({ params }) {
 
           <section aria-labelledby="judul-catatan">
             <h2 id="judul-catatan" className="kode mb-3 text-signal-hi">
-              // Catatan arsip
+              Catatan arsip
             </h2>
             <div className="space-y-4 border-l-2 border-line-hi pl-5 leading-relaxed text-frost/90">
               {paragraf.map((p, i) => (
@@ -130,8 +135,12 @@ export default async function DetailKarakterPage({ params }) {
         className="grid gap-px border border-line bg-line sm:grid-cols-2"
       >
         {[
-          { item: sebelumnya, arah: '← Rekaman sebelumnya', rata: 'text-left' },
-          { item: berikutnya, arah: 'Rekaman berikutnya →', rata: 'sm:text-right' },
+          { item: sebelumnya, arah: "← Rekaman sebelumnya", rata: "text-left" },
+          {
+            item: berikutnya,
+            arah: "Rekaman berikutnya →",
+            rata: "sm:text-right",
+          },
         ].map(({ item, arah, rata }) =>
           item ? (
             <Link
@@ -145,7 +154,11 @@ export default async function DetailKarakterPage({ params }) {
               </span>
             </Link>
           ) : (
-            <div key={arah} className="arsir hidden bg-deck sm:block" aria-hidden="true" />
+            <div
+              key={arah}
+              className="arsir hidden bg-deck sm:block"
+              aria-hidden="true"
+            />
           ),
         )}
       </nav>

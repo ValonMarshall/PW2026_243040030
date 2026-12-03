@@ -1,5 +1,5 @@
-// app/not-found.js — halaman 404 (rute tidak ada, atau id karakter tidak ditemukan)
-import Link from 'next/link';
+// app/not-found.js — halaman 404
+import Link from "next/link";
 
 export default function NotFound() {
   return (

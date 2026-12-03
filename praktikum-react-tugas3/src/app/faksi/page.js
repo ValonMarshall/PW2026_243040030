@@ -1,4 +1,4 @@
-// app/faksi/page.js — Halaman statis: daftar faksi dan anggotanya (/faksi)
+//daftar faksi dan anggotanya (/faksi)
 import Link from "next/link";
 import GambarKarakter from "@/components/GambarKarakter";
 import JudulHalaman from "@/components/JudulHalaman";
@@ -47,7 +47,7 @@ export default function FaksiPage() {
               {f.anggota.map((k) => (
                 <li key={k.id}>
                   <Link href={`/karakter/${k.id}`} className="group block">
-                    <div className="relative aspect-[3/4] overflow-hidden border border-line bg-void transition-colors group-hover:border-signal">
+                    <div className="relative aspect-3/4 overflow-hidden border border-line bg-void transition-colors group-hover:border-signal">
                       <GambarKarakter
                         src={k.gambar}
                         alt={`Potret ${k.nama}`}

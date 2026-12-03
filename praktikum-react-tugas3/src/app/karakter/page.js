@@ -1,10 +1,10 @@
 // app/karakter/page.js — Arsip Karakter (/karakter)
-import FilterKarakter from '@/components/FilterKarakter';
-import JudulHalaman from '@/components/JudulHalaman';
-import { semuaKarakter, daftarFaksi, ringkasKarakter } from '@/lib/karakter';
+import FilterKarakter from "@/components/FilterKarakter";
+import JudulHalaman from "@/components/JudulHalaman";
+import { semuaKarakter, daftarFaksi, ringkasKarakter } from "@/lib/karakter";
 
 export const metadata = {
-  title: 'Arsip Karakter',
+  title: "Arsip Operator",
 };
 
 export default function ArsipKarakterPage() {
@@ -14,7 +14,7 @@ export default function ArsipKarakterPage() {
 
   return (
     <div className="space-y-8">
-      <JudulHalaman kode="SEC.02 // Arsip" judul="Arsip Karakter">
+      <JudulHalaman kode="SEC.02 // Arsip" judul="Arsip Operator">
         Pilih salah satu karakter di bawah untuk melihat potret, faksi, dan
         catatan lengkapnya. Saring berdasarkan faksi atau cari dengan kata
         kunci.

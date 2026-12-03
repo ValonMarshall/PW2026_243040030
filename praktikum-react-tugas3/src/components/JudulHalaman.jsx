@@ -1,5 +1,5 @@
 // components/JudulHalaman.jsx
-// Kepala halaman yang dipakai berulang: kode seksi + judul + keterangan.
+// Kepala halaman
 export default function JudulHalaman({ kode, judul, children }) {
   return (
     <header className="space-y-3">
