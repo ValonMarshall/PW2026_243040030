@@ -1,5 +1,4 @@
 // data/faksi.js
-
 export const infoFaksi = {
   "Rhodes Island": {
     deskripsi:

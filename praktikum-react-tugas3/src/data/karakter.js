@@ -1,15 +1,4 @@
-// data/karakter.js
-//
-// ┌──────────────────────────────────────────────────────────────────────┐
-// │  FILE INI SATU-SATUNYA TEMPAT YANG PERLU ANDA EDIT UNTUK KARAKTER.   │
-// │  Tambah karakter  = salin satu blok { ... } lalu ubah isinya.        │
-// │  Hapus karakter   = hapus blok-nya.                                  │
-// │  Urutan di sini   = urutan tampil di katalog (nomor rekaman).        │
-// └──────────────────────────────────────────────────────────────────────┘
-//
-// Field WAJIB : id, nama, faksi, gambar, ringkasan, deskripsi
-// Field opsional: namaKode, peran, tingkat (1-6), profil, sorotan
-//
+// data/karakter.js\
 //   id         huruf kecil, angka, tanda minus. Jadi alamat URL (/karakter/<id>)
 //              dan tidak boleh kembar. Contoh: 'nama-karakter'
 //   gambar     path dari folder public/. Contoh: '/karakter/nama-karakter.png'
@@ -20,8 +9,7 @@
 //   profil     pasangan "label: isi" bebas, tampil sebagai tabel data.
 //   sorotan    true  -> karakter ini tampil besar di hero Beranda.
 //
-// Kesalahan pengisian akan dilaporkan jelas oleh lib/karakter.js saat
-// `npm run dev` / `npm run build` berjalan.
+// Kesalahan pengisian akan dilaporkan jelas oleh lib/karakter.js saat `npm run dev` / `npm run build` berjalan.
 
 export const daftarKarakter = [
   {

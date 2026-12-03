@@ -6,7 +6,7 @@ import { infoFaksi, deskripsiBawaan } from "@/data/faksi";
 const POLA_ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const FIELD_WAJIB = ["id", "nama", "faksi", "gambar", "ringkasan", "deskripsi"];
 
-// Validasi dijalankan sekali saat modul dimuat. Jika ada yang salah, `npm run dev` atau `npm run build` berhenti dengan pesan yang menunjuk karakter bermasalah.
+// Validasi jika ada yang salah, `npm run dev` atau `npm run build` berhenti dengan pesan yang menunjuk karakter bermasalah.
 function validasi(daftar) {
   const sudahAda = new Set();
 
