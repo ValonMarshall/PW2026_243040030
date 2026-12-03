@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Placeholder karakter 09">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06101a"/>
+      <stop offset="1" stop-color="#0d2944"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#21c0d8" stroke-opacity=".10"/>
+    </pattern>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0V10" stroke="#21c0d8" stroke-opacity=".16"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <rect width="600" height="800" fill="url(#grid)"/>
+  <rect y="560" width="600" height="240" fill="url(#hatch)"/>
+  <circle cx="300" cy="430" r="250" fill="none" stroke="#21c0d8" stroke-opacity=".12"/>
+  <circle cx="300" cy="430" r="190" fill="none" stroke="#21c0d8" stroke-opacity=".12"/>
+  
+  <g fill="#0f2e4b" stroke="#21c0d8" stroke-opacity=".55" stroke-width="2">
+    <path d="M50 800 C62 650 170 604 300 594 C430 604 538 650 550 800Z"/>
+    <rect x="268" y="500" width="64" height="100"/>
+    <ellipse cx="300" cy="430" rx="78" ry="98"/>
+  </g>
+  <g fill="#173f63" stroke="#21c0d8" stroke-opacity=".7" stroke-width="2"><path d="M196 470 C190 330 240 286 300 286 C360 286 410 330 404 470 C396 400 360 360 300 360 C240 360 204 400 196 470Z"/></g>
+  <path d="M286 436h28M300 422v28" stroke="#21c0d8" stroke-opacity=".0"/>
+  <text x="34" y="738" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="170" font-weight="700" fill="none" stroke="#21c0d8" stroke-opacity=".38" stroke-width="2">09</text>
+  <text x="34" y="150" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="20" letter-spacing="4" fill="#21c0d8" fill-opacity=".9">PLACEHOLDER</text>
+  <text x="34" y="176" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" letter-spacing="2" fill="#7392ad">GANTI DENGAN GAMBAR KARAKTER 3:4</text>
+  <g stroke="#21c0d8" stroke-width="3" fill="none">
+    <path d="M14 46V14H46"/><path d="M586 46V14H554"/><path d="M14 754v32h32"/><path d="M586 754v32h-32"/>
+  </g>
+</svg>
